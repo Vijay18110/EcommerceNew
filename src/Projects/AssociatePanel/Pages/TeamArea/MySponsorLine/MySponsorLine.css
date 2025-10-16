@@ -1,0 +1,29 @@
+.my-sponsor-line .search-box input {
+  border-right: 0;
+}
+
+.my-sponsor-line .search-box .btn {
+  border-radius: 0;
+}
+
+.my-sponsor-line .modern-table table {
+  border-collapse: separate;
+  border-spacing: 0 6px;
+}
+
+.my-sponsor-line .modern-table table thead th {
+  background: #f8f9fa;
+  font-weight: 600;
+  border: none;
+}
+
+.my-sponsor-line .modern-table table tbody tr {
+  background: #fff;
+  box-shadow: none !important;
+}
+
+.my-sponsor-line .modern-table table tbody tr:hover {
+  background: inherit !important;
+  transition: 0.2s ease-in-out;
+  box-shadow: none !important;
+}

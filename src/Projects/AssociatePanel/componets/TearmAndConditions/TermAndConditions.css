@@ -1,0 +1,17 @@
+.main-wrapper .content p {
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.condition-ol {
+  list-style: auto;
+  margin: 10px 0 20px 18px;
+  padding: 0;
+  display: inline-block;
+  width: 100%;
+}
+
+.condition-ol li {
+  margin-bottom: 15px;
+  font-size: 16px;
+}

@@ -1,0 +1,156 @@
+/* Tooltip.css */
+.tooltip-container {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  max-width: 20px;
+  max-height: 24px;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 5px;
+  padding: 6px 10px;
+  position: absolute;
+  z-index: 1;
+  top: -63px;
+  left: -39px;
+  font-size: 12px;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  white-space: nowrap;
+  position: relative;
+  & i {
+    display: inline-block;
+    width: 23px;
+    height: 23px;
+    z-index: -1;
+    bottom: -4px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    background-color: #333;
+    border-radius: 2px;
+  }
+}
+
+.tooltip-text1 {
+  visibility: hidden;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 8px;
+  padding: 6px 10px;
+  position: absolute;
+  text-align: justify;
+  z-index: 1;
+  font-size: 14px;
+
+  bottom: 125%; /* above the element */
+  left: 50%;
+  transform: translateX(-40%);
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  white-space: nowrap;
+}
+.tooltip-text2 {
+  background-color: #f2ec43;
+  color: #686868;
+  text-align: center;
+  border-radius: 0px;
+  padding: 6px 10px;
+  text-align: justify;
+  font-size: 14px;
+  position: absolute;
+  z-index: 1;
+  bottom: 27px;
+  /* left: -79px; */
+  transform: translateX(-10%);
+  transition: opacity 0.2s ease-in-out;
+  white-space: nowrap;
+  visibility: visible;
+  opacity: 1;
+}
+.tooltip-container:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}
+.plot-find-plotno {
+  background: #2aacf1;
+  width: 110%;
+  color: white;
+  margin-left: -10px;
+  margin-top: -6px;
+  /* margin-bottom: 6px; */
+  padding: 3px 6px;
+}
+/* .plot-find-ProjectName {
+  background: #aacaee;
+  width: 112%;
+  margin-left: -10px;
+  margin-top: -6px;
+  margin-bottom: 6px;
+  padding: 3px 6px;
+  text-align: left;
+  font-size: 14px;
+  color: #fff;
+}
+.plot-find-BlockName {
+  background: #939eaa;
+  width: 112%;
+  margin-left: -10px;
+  margin-top: -6px;
+  margin-bottom: 6px;
+  padding: 3px 6px;
+  text-align: left;
+  font-size: 14px;
+  color: #fff;
+}
+.plot-find-PlotArea {
+  background: #556981;
+  width: 112%;
+  margin-left: -10px;
+  margin-top: -6px;
+  margin-bottom: 6px;
+  padding: 3px 6px;
+  text-align: left;
+  font-size: 14px;
+  color: #fff;
+}
+.plot-find-ynBookedStatus {
+  background: #698093;
+  width: 112%;
+  margin-left: -10px;
+  margin-top: -6px;
+  margin-bottom: 6px;
+  padding: 3px 6px;
+  text-align: left;
+  font-size: 14px;
+  color: #fff;
+}
+.plot-find-BookedBy {
+  background: #808da3;
+  width: 112%;
+  margin-left: -10px;
+  margin-top: -6px;
+  margin-bottom: 6px;
+  padding: 3px 6px;
+  text-align: left;
+  font-size: 14px;
+  color: #fff;
+}
+.plot-find-RefBy {
+  background: #939eaa;
+  width: 112%;
+  margin-left: -10px;
+  margin-top: -6px;
+  margin-bottom: 6px;
+  padding: 3px 6px;
+  text-align: left;
+  font-size: 14px;
+  color: #fff;
+} */

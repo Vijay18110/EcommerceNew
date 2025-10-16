@@ -1,0 +1,1 @@
+export const APP_VERSION = "1.0"; // Define the app version here
